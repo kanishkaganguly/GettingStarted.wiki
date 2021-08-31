@@ -1,0 +1,3 @@
+- Install Docker
+- Setup nvidia-docker2
+- Get started with ROS
