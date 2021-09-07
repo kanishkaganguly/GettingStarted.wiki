@@ -1,3 +1,3 @@
 - [Install Docker and Portainer](https://github.com/kanishkaganguly/GettingStarted/wiki/Installing-Docker#installing-docker-and-portainer)
-- Setup nvidia-docker2
+- [Setup nvidia-docker2](https://github.com/kanishkaganguly/GettingStarted/wiki/Installing-%60nvidia-docker2%60)
 - Get started with ROS
