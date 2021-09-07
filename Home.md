@@ -3,5 +3,5 @@
 ### Getting started with installing a ROS Melodic development environment in Docker
 
 - [Install Docker and Portainer](https://github.com/kanishkaganguly/GettingStarted/wiki/Installing-Docker#installing-docker-and-portainer) 
-- Install nvidia-docker2
+- [Install nvidia-docker2](https://github.com/kanishkaganguly/GettingStarted/wiki/Installing-%60nvidia-docker2%60)
 - Working with ROS
