@@ -77,3 +77,12 @@ Generally, it makes sense to have a project directory on the host PC, where all 
 │                          │             │                          │
 └──────────────────────────┘             └──────────────────────────┘
 ```
+
+### Working on the container
+Once the container has been started, we need to execute all commands "in" the container through the shell. In a terminal window on the host PC, enter the following:
+```bash
+docker exec -it -u user ROSContainer /bin/bash
+```
+This should change your terminal window to a bash instance hosted inside the container. Whatever commands you run on this bash instance will be executed on the container, not on your host.
+
+It is recommended, especially when working with ROS, to use a tmux instance alongside, since it is quite common to require multiple bash instances for running multiple nodes on ROS.
